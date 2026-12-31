@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value="New Program"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-30 09:03:38 PM"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="color, emregency" type="String" array="False" size=""/>
+            <output expression="&quot;Enter traffic ligth color&quot;" newline="True"/>
+            <input variable="color"/>
+            <output expression="&quot;Enter emergency Yes or NO&quot;" newline="True"/>
+            <input variable="emregency"/>
+            <if expression="emregency == &quot;Yes&quot;">
+                <then>
+                    <output expression="&quot;Give way&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="color == &quot;Red&quot;">
+                        <then>
+                            <output expression="&quot;Stop&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="color == &quot;Yellow&quot;">
+                                <then>
+                                    <output expression="&quot;Slow down and prepare to stop&quot;" newline="True"/>
+                                </then>
+                                <else>
+                                    <if expression="color == &quot;Green&quot;">
+                                        <then>
+                                            <output expression="&quot;Move&quot;" newline="True"/>
+                                        </then>
+                                        <else>
+                                            <output expression="&quot;Invalid-signal&quot;" newline="True"/>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
